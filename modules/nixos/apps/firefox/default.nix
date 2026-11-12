@@ -32,6 +32,7 @@ let
     user-agent-string-switcher
     gnome-shell-integration
     passwork-self-hosted
+    tab-session-manager
   ];
 
   defaultSettings = {
@@ -79,6 +80,10 @@ in
             policies.ExtensionSettings = listToAttrs (
               map (p: nameValuePair p.addonId { private_browsing = true; }) extensionPackages
             );
+
+            # Passwords are handled by KeePassXC / Passwork, so stop Firefox
+            # from prompting to save logins on every site.
+            policies.OfferToSaveLogins = false;
 
             profiles.${config.${namespace}.user.name} = {
               inherit (cfg) extraConfig userChrome;
