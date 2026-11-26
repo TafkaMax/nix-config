@@ -25,6 +25,7 @@ in
         yed = enabled;
         gamja = enabled;
         spotify = enabled;
+        google-chrome = enabled;
       };
       tools = {
         wireshark = enabled;
