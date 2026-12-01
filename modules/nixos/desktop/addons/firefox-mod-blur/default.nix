@@ -20,7 +20,6 @@ in
   config = mkIf cfg.enable {
     ${namespace} = {
       apps.firefox = {
-        extraConfig = "user_pref(\"toolkit.legacyUserProfileCustomizations.stylesheets\", true)";
         userChrome = ''
           @import "${pkgs.${namespace}.firefox-mod-blur}/userChrome.css";
         '';
@@ -34,6 +33,12 @@ in
         extraOptions = {
           programs.firefox = {
             profiles.${config.${namespace}.user.name} = {
+              settings = {
+                # Load userChrome.css / userContent.css at all.
+                "toolkit.legacyUserProfileCustomizations.stylesheets" = true;
+                # Let the theme's SVG icons pick up theme colors (removes the theme's warning banner).
+                "svg.context-properties.content.enabled" = true;
+              };
               userContent = ''
                 @import "${pkgs.${namespace}.firefox-mod-blur}/userContent.css";
               '';
