@@ -1,6 +1,7 @@
 {
   config,
   namespace,
+  pkgs,
   lib,
   ...
 }:
@@ -21,6 +22,9 @@ in
   };
 
   config = mkIf cfg.enable {
+    environment.systemPackages = with pkgs; [
+      pipewire.jack
+    ];
     # rtkit is optional but recommended
     security.rtkit.enable = true;
 
@@ -29,7 +33,6 @@ in
       alsa.enable = true;
       alsa.support32Bit = true;
       pulse.enable = true;
-      jack.enable = true;
     };
 
     # Disable pulseaudio, it conflicts with pipewire too.

@@ -22,7 +22,6 @@ let
     # explicitly downloaded extensions
     appindicator
     no-overview
-    pano
     hot-edge
     pop-shell
     alphabetical-app-grid
@@ -207,7 +206,6 @@ in
     environment.gnome.excludePackages =
       (with pkgs; [
         gnome-connections # rdp/remmina like tool
-        gnome-photos # photo gallery like thingy
         gnome-tour # welcome thingy that shows new things in a gnome release
       ])
       ++ (with pkgs; [

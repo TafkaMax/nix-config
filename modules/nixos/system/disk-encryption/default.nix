@@ -32,7 +32,6 @@ in
         ];
         luks.devices = {
           crypt = {
-            preLVM = true;
           };
         };
       };
