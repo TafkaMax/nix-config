@@ -12,6 +12,8 @@ inputs.jailed-agents.lib.${pkgs.stdenv.hostPlatform.system}.makeJailedClaudeCode
     pkgs.python313Packages.jinja2
     pkgs.openssl
     pkgs.nmap
+    pkgs.util-linuxMinimal
+    pkgs.dnsutils
   ];
   fwdEnv = [ "CLAUDE_CODE_OAUTH_TOKEN" ];
 }
