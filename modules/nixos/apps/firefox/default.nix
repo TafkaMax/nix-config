@@ -33,6 +33,7 @@ let
     gnome-shell-integration
     passwork-self-hosted
     tab-session-manager
+    react-devtools
   ];
 
   defaultSettings = {
