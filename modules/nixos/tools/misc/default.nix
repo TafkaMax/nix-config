@@ -64,6 +64,9 @@ in
 
       # Disk utils
       smartmontools
+
+      # Crypto tools
+      openssl
     ];
   };
 }
