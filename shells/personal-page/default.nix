@@ -20,6 +20,13 @@ pkgs.mkShell {
   LD_LIBRARY_PATH = lib.makeLibraryPath [
     pkgs.stdenv.cc.cc
     pkgs.zlib
+    pkgs.openldap
+    pkgs.cyrus_sasl
+  ];
+  # Headers/libs for Python packages built from source (python-ldap needs lber.h, ldap.h, sasl.h)
+  buildInputs = with pkgs; [
+    openldap
+    cyrus_sasl
   ];
   packages = with pkgs; [
     # Node
