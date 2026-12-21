@@ -27,6 +27,9 @@ in
         spotify = enabled;
         google-chrome = enabled;
       };
+      cli-apps = {
+        glab = enabled;
+      };
       tools = {
         wireshark = enabled;
         apache-directory-studio = enabled;

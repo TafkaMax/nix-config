@@ -27,9 +27,16 @@ in
         spotify = enabled;
         google-chrome = enabled;
       };
+<<<<<<< Updated upstream
+=======
+      cli-apps = {
+        terraform = enabled;
+        glab = enabled;
+      };
+>>>>>>> Stashed changes
       tools = {
         gns3 = enabled;
-        virtualbox = enabled;
+        #virtualbox = enabled;  # Not needed and too heavy to build. Also VB future uncertain.
         libvirtd = enabled;
         wireshark = enabled;
         apache-directory-studio = enabled;
