@@ -15,10 +15,10 @@ let
   # Not available in rycee's NUR repo, packaged from addons.mozilla.org.
   passwork-self-hosted = addons.buildFirefoxXpiAddon rec {
     pname = "passwork-self-hosted";
-    version = "2.0.38";
+    version = "2.1.0";
     addonId = "{5772be84-2f2f-49a8-8236-0e002ce5165d}";
-    url = "https://addons.mozilla.org/firefox/downloads/file/4836655/passwork_self_hosted-${version}.xpi";
-    sha256 = "a1537a8fbc206ad689d45a3d1b2f489f5cda471518e35cc41106c6764e289b05";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5386192/passwork_self_hosted-${version}.xpi";
+    sha256 = "e0b762880288a3788b2dd43b2628f9dfec5d3cada917b1713e1ba75746b676fd";
     meta = {
       description = "Passwork self-hosted browser extension";
       license = licenses.unfree;
