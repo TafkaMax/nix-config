@@ -3,7 +3,7 @@
 pkgs.fetchFromGitHub {
   owner = "datguypiko";
   repo = "Firefox-Mod-Blur";
-  rev = "862997246204d946cd768fc3b036daff8e505003";
-  sha256 = "sha256-oPXsHswAAJcP4j1PNZ7kjqa5ixfYJkid/qVk2YA1DRk=";
+  rev = "3125887b0af715597586e71040600c30ec4c42e6";
+  sha256 = "sha256-wAesB3IVsNUHsVv36rEATUQ30ue442YI3zZl4diatIw=";
   name = "firefox-mod-blur";
 }
