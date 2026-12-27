@@ -64,13 +64,30 @@ with lib.${namespace};
 
         theme = {
           enable = true;
-          name = "everforest"; # https://notashelf.github.io/nvf/options.html#opt-vim.theme.name
-          style = "soft";
+          default = "everforest";
+          themes.everforest = {
+            enable = true;
+            setupOpts.style = "soft";
+          };
         };
 
         statusline = {
           lualine = {
-            theme = "everforest"; # https://notashelf.github.io/nvf/options.html#opt-vim.statusline.lualine.theme
+            integrations = {
+              breadcrumbs = {
+                # https://github.com/LunarVim/breadcrumbs.nvim
+                # Breadcrumbs is a plugin that works with nvim-navic to provide context about your code in the winbar.
+                nvim-navic.enable = true;
+                # https://github.com/hasansujon786/nvim-navbuddy?tab=readme-ov-file#-customise
+                # A simple popup display that provides breadcrumbs like navigation feature but in keyboard centric manner inspired by ranger file manager.
+                navbuddy.enable = true;
+              };
+            };
+            setupOpts = {
+              options = {
+                theme = "everforest"; # https://notashelf.github.io/nvf/options.html#opt-vim.statusline.lualine.theme
+              };
+            };
           };
         };
 
@@ -294,14 +311,6 @@ with lib.${namespace};
           noice.enable = true;
           colorizer.enable = true;
           illuminate.enable = true;
-          breadcrumbs = {
-            # https://github.com/LunarVim/breadcrumbs.nvim
-            # Breadcrumbs is a plugin that works with nvim-navic to provide context about your code in the winbar.
-            enable = true;
-            # https://github.com/hasansujon786/nvim-navbuddy?tab=readme-ov-file#-customise
-            # A simple popup display that provides breadcrumbs like navigation feature but in keyboard centric manner inspired by ranger file manager.
-            navbuddy.enable = true;
-          };
           smartcolumn = {
             # https://github.com/m4xshen/smartcolumn.nvim
             enable = true; # A Neovim plugin hiding your colorcolumn when unneeded.

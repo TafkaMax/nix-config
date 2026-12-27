@@ -37,7 +37,7 @@ in
       extraOptions = {
         # Use Neovim for Git diffs.
         imports = [
-          inputs.nvf.homeManagerModules.default
+          inputs.nvf.homeModules.default
           ./neovim-nvf-config.nix
           ./editorconfig.nix
         ];

@@ -139,7 +139,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nvf = {
-      url = "github:notashelf/nvf/release/26.07";
+      url = "github:notashelf/nvf/release/26.12";
     };
 
     # Sandboxed/jailed coding agents (Claude Code, etc.) via bubblewrap
